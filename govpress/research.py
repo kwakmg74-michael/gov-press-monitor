@@ -616,6 +616,9 @@ LINKS: tuple[dict[str, str], ...] = (
     {"name": "대한건설정책연구원", "group": "연구소",
      "note": "건설 산업과 제도 연구",
      "url": "https://www.ricon.re.kr"},
+    {"name": "한국주택환경연구원", "group": "연구소",
+     "note": "집수리·유지관리 기술 교육과 연구. 집수리 창업 지원",
+     "url": "https://www.koreaihe.com/"},
     # --- 연구소 : 금융지주 ---
     {"name": "KB경영연구소", "group": "연구소",
      "note": "부동산·금융 시장 보고서. 민간이라 시각이 다르다",
@@ -702,6 +705,18 @@ LINKS: tuple[dict[str, str], ...] = (
     {"name": "한국경제인협회", "group": "협회",
      "note": "경제단체(옛 전경련). 기업·경제 조사 보고서",
      "url": "https://www.fki.or.kr"},
+    {"name": "대한주택임대인협회", "group": "협회",
+     "note": "임대인 단체. 임대차 제도와 임대인 지원 소식",
+     "url": "https://www.korla.or.kr"},
+    {"name": "한국공인중개사협회", "group": "협회",
+     "note": "공인중개사 단체. 중개 업계 소식과 제도 안내",
+     "url": "https://www.kar.or.kr/"},
+    {"name": "대한주택관리사협회", "group": "협회",
+     "note": "주택관리사 단체. 공동주택 관리 제도와 소식",
+     "url": "https://www.khma.org/"},
+    {"name": "한국감정평가협회", "group": "협회",
+     "note": "감정평가사 단체. 감정평가 제도와 업계 소식",
+     "url": "https://www.kapanet.or.kr/"},
 )
 
 
