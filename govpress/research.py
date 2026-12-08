@@ -714,7 +714,7 @@ LINKS: tuple[dict[str, str], ...] = (
     {"name": "대한주택관리사협회", "group": "협회",
      "note": "주택관리사 단체. 공동주택 관리 제도와 소식",
      "url": "https://www.khma.org/"},
-    {"name": "한국감정평가협회", "group": "협회",
+    {"name": "한국감정평가사협회", "group": "협회",
      "note": "감정평가사 단체. 감정평가 제도와 업계 소식",
      "url": "https://www.kapanet.or.kr/"},
 )
